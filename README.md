@@ -23,13 +23,13 @@ All files follow a standardized naming convention:
 | LinkedIn | Introduction to Data Science | 2023-02-13 | [link](./linkedin-introduction-to-data-science-2023-02-13.pdf) |
 | LinkedIn | Introduction to Linux | 2022-12-31 | [link](./linkedin-introduction-to-linux-2022-12-31.pdf) |
 | LinkedIn | Learning Vim | 2023-02-14 | [link](./linkedin-learning-vim-2023-02-14.pdf) |
-| LinkedIn | Outlook 2021 Formação Básica | 2023-02-14 | [link](./linkedin-outlook-2021-formação-básica-2023-02-14.pdf) |
-| LinkedIn | PowerPoint 2021 Formação Básica | 2023-02-14 | [link](./linkedin-powerpoint-2021-formação-básica-2023-02-14.pdf) |
+| LinkedIn | Outlook 2021 Formação Básica | 2023-02-14 | [link](./linkedin-outlook-2021-formacao-basica-2023-02-14.pdf) |
+| LinkedIn | PowerPoint 2021 Formação Básica | 2023-02-14 | [link](./linkedin-powerpoint-2021-formacao-basica-2023-02-14.pdf) |
 | LinkedIn | Security Testing Nmap Security Scanning | 2023-02-15 | [link](./linkedin-security-testing-nmap-security-scanning-2023-02-15.pdf) |
 | LinkedIn | Torne-se Especialista em Microsoft Office | 2023-02-14 | [link](./linkedin-torne-se-especialista-em-microsoft-office-2023-02-14.pdf) |
 | LinkedIn | Windows 11 Formação Básica | 2022-11-12 | [link](./linkedin-windows-11-formacao-basica-2022-11-12.pdf) |
 | LinkedIn | Windows 11 Security | 2023-02-13 | [link](./linkedin-windows-11-security-2023-02-13.pdf) |
-| LinkedIn | Word 2021 Formação Básica | 2023-02-13 | [link](./linkedin-word-2021-formação-básica-2023-02-13.pdf) |
+| LinkedIn | Word 2021 Formação Básica | 2023-02-13 | [link](./linkedin-word-2021-formacao-basica-2023-02-13.pdf) |
 | Programming Hub | Data Science | 2023-02-16 | [link](./programminghub-data-science-2023-02-16.pdf) |
 | Programming Hub | Fundamentals | 2022-11-11 | [link](./programminghub-fundamentals-2022-11-11.pdf) |
 | Programming Hub | Git | 2022-11-11 | [link](./programminghub-git-2022-11-11.pdf) |
