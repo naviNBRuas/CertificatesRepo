@@ -45,8 +45,31 @@ All files follow a standardized naming convention:
 | SoloLearn | SQL | Unknown | [link](./sololearn-sql-0000-00-00.png) |
 | Udemy | Cyber Security Exploiting Course | 2022-11-07 | [link](./udemy-cybersecurityexploitingcourse-2022-11-07.pdf) |
 | Udemy | IP Addressing and Subnetting | 2022-11-07 | [link](./udemy-ipadressingandsubnetting-2022-11-07.pdf) |
-| Congresso | 9º Congresso de TI | 2022-11-10 | [link](./congresso-9-congresso-de-ti-2022-11-10.pdf) |
-| Cibersegurança | Boas Práticas Cibersegurança | 2022-11-08 | [link](./curso-boas-praticas-ciberseguranca-2022-11-08.pdf) |
+| Congresso | 9º Congresso de TI | 2022-11-10 | [link](./congresso-de-ti-certificado-2022-11-10.pdf) |
+| Cibersegurança | Boas Práticas Cibersegurança | 2022-11-08 | [link](./ibsec-curso-boas-praticas-ciberseguranca-2022-11-08.pdf) |
+| Anthropic | AI Fluency AI Capabilities and Limitations | 2026-06-13 | [link](./anthropic-ai-fluency-ai-capabilities-and-limitations-2026-06-13.pdf) |
+| Anthropic | AI Fluency for Educators | 2026-06-13 | [link](./anthropic-ai-fluency-for-educators-2026-06-13.pdf) |
+| Anthropic | AI Fluency for Nonprofits | 2026-06-13 | [link](./anthropic-ai-fluency-for-nonprofits-2026-06-13.pdf) |
+| Anthropic | AI Fluency for Small Businesses | 2026-06-13 | [link](./anthropic-ai-fluency-for-small-businesses-2026-06-13.pdf) |
+| Anthropic | AI Fluency for Students | 2026-06-13 | [link](./anthropic-ai-fluency-for-students-2026-06-13.pdf) |
+| Anthropic | AI Fluency Framework and Foundations | 2026-06-13 | [link](./anthropic-ai-fluency-framework-and-foundations-2026-06-13.pdf) |
+| Anthropic | Claude 101 | 2026-05-22 | [link](./anthropic-claude-101-2026-05-22.pdf) |
+| Anthropic | Claude Code 101 | 2026-05-22 | [link](./anthropic-claude-code-101-2026-05-22.pdf) |
+| Anthropic | Claude Code in Action | 2026-05-22 | [link](./anthropic-claude-code-in-action-2026-05-22.pdf) |
+| Anthropic | Claude Platform 101 | 2026-06-13 | [link](./anthropic-claude-platform-101-2026-06-13.pdf) |
+| Anthropic | Claude with Amazon Bedrock | 2026-06-13 | [link](./anthropic-claude-with-amazon-bedrock-2026-06-13.pdf) |
+| Anthropic | Claude with Google Vertex AI | 2026-06-13 | [link](./anthropic-claude-with-google-vertex-ai-2026-06-13.pdf) |
+| Anthropic | Claude with the Anthropic API | 2026-06-13 | [link](./anthropic-claude-with-the-anthropic-api-2026-06-13.pdf) |
+| Anthropic | Introduction to Agent Skills | 2026-06-13 | [link](./anthropic-introduction-to-agent-skills-2026-06-13.pdf) |
+| Anthropic | Introduction to Claude Cowork | 2026-05-22 | [link](./anthropic-introduction-to-claude-cowork-2026-05-22.pdf) |
+| Anthropic | Introduction to Model Context Protocol | 2026-06-13 | [link](./anthropic-introduction-to-model-context-protocol-2026-06-13.pdf) |
+| Anthropic | Introduction to Subagents | 2026-06-13 | [link](./anthropic-introduction-to-subagents-2026-06-13.pdf) |
+| Anthropic | Model Context Protocol Advanced Topics | 2026-06-13 | [link](./anthropic-model-context-protocol-advanced-topics-2026-06-13.pdf) |
+| Anthropic | Teaching the AI Fluency Framework | 2026-06-13 | [link](./anthropic-teaching-the-ai-fluency-framework-2026-06-13.pdf) |
+| CGU | Curso Auditoria Interna na Perspectiva Governamental e a Ferramenta de Maturidade IA CM | 2023-10-10 | [link](./cgu-curso-auditoria-interna-na-perspectiva-governamental-e-a-ferramenta-de-maturidade-IA-CM-2023-10-10.pdf) |
+| CGU | Introdução ao Uso de Drones | 2023-09-29 | [link](./cgu-introducao-ao-uso-de-drones-2023-09-29.pdf) |
+| CGU | Introdução a Lei Geral de Proteção de Dados LGPD | 2023-10-04 | [link](./cgu-introducao-a-lei-geral-de-protecao-de-dados-lgpd-2023-10-04.pdf) |
+| CGU | Trabalhar de Forma Segura com Tecnologias Digitais | 2023-09-23 | [link](./cgu-trabalhar-de-forma-segura-com-tecnologias-digitais-2023-09-23.pdf) |
 
 ## Maintenance
 
